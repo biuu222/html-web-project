@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="200">
+  <rect width="600" height="200" fill="#e8eaf6"/>
+  <rect x="0" y="0" width="200" height="200" fill="#ffcdd2"/>
+  <rect x="200" y="0" width="200" height="200" fill="#c5cae9"/>
+  <rect x="400" y="0" width="200" height="200" fill="#b2dfdb"/>
+  <text x="100" y="100" font-size="20" text-anchor="middle" fill="#6a1b9a">Секция 1</text>
+  <text x="300" y="100" font-size="20" text-anchor="middle" fill="#283593">Секция 2</text>
+  <text x="500" y="100" font-size="20" text-anchor="middle" fill="#00695c">Секция 3</text>
+</svg>

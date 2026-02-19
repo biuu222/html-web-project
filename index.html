@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>HomePage — Лабораторная: Первое знакомство с тэгами</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body bgcolor="#fff8e1">
+  <header>
+    <h1>HomePage — Первая лабораторная по HTML</h1>
+    <nav>
+      <a href="index.html">Главная</a> |
+      <a href="about.html">О сайте</a> |
+      <a href="gallery.html">Галерея</a> |
+      <a href="form.html">Форма</a> |
+      <a href="iframe_example.html" target="_blank">Iframe (пример)</a>
+    </nav>
+  </header>
+
+  <section>
+    <h2>Задача</h2>
+    <p>Создать небольшую домашнюю страницу, где продемонстрировать основные HTML-теги: списки, таблицы, изображения, ссылки, формы, iframe и карта изображения.</p>
+
+    <h3>Список навыков</h3>
+    <ul>
+      <li><b>HTML</b> — структура документа</li>
+      <li><i>Формы</i> — ввод данных</li>
+      <li><u>Изображения</u> и <strike>устаревшие тэги</strike></li>
+    </ul>
+
+    <h3>Пример нумерованного списка</h3>
+    <ol>
+      <li>Создать файл index.html</li>
+      <li>Добавить стили в styles.css</li>
+      <li>Добавить форму с разными полями</li>
+    </ol>
+
+    <p><big>Блок с использованием &lt;big&gt; и &lt;small&gt; тегов:</big> <small>маленький текст</small></p>
+
+    <marquee behavior="scroll" direction="left">Пример тега &lt;marquee&gt; — движущийся текст (устаревший)</marquee>
+
+    <h3>Таблица (пример)</h3>
+    <table border="1" cellpadding="6" cellspacing="4" width="90%">
+      <tr bgcolor="#f0f8ff">
+        <td colspan="2"><font size="+2"><b>Информация</b></font></td>
+      </tr>
+      <tr>
+        <td>Автор</td>
+        <td>Студент</td>
+      </tr>
+      <tr>
+        <td>Вариант</td>
+        <td>3</td>
+      </tr>
+    </table>
+
+    <h3>Карта изображения (usemap)</h3>
+    <p>Ниже — изображение с горячими зонами (пример).</p>
+    <img src="images/map_example.svg" width="600" height="200" usemap="#map1" alt="Map example" border="0">
+    <map name="map1">
+      <area shape="rect" coords="0,0,200,200" href="https://example.com" title="Секция 1">
+      <area shape="rect" coords="200,0,400,200" href="about.html" title="Секция 2">
+      <area shape="rect" coords="400,0,600,200" href="gallery.html" title="Секция 3">
+    </map>
+
+  </section>
+
+  <footer>
+    <p>Лабораторная работа — демо. Открыть <a href="about.html">О сайте</a> для подробностей.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

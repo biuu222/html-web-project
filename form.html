@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Форма — Демонстрация</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header><h1>Демонстрационная форма</h1></header>
+
+  <form id="demoForm" action="javascript:void(0);" method="post" enctype="multipart/form-data">
+    <p><label>ФИО: <input type="text" name="fio" size="40" maxlength="60" value=""></label></p>
+
+    <p><label>Краткая биография:<br>
+    <textarea name="bio" cols="40" rows="5" wrap="soft"></textarea></label></p>
+
+    <p>Выберите дня недели (пример select):<br>
+    <select name="week" size="4">
+      <option value="1">Понедельник</option>
+      <option value="2">Вторник</option>
+      <option value="3">Среда</option>
+      <option value="4">Четверг</option>
+    </select>
+    </p>
+
+    <p>Навыки:<br>
+      <input type="checkbox" name="skill" value="html" checked>HTML
+      <input type="checkbox" name="skill" value="js">JavaScript
+      <input type="checkbox" name="skill" value="css">CSS
+    </p>
+
+    <p>Пол:<br>
+      <input type="radio" name="gender" value="m" checked>Мужской
+      <input type="radio" name="gender" value="f">Женский
+    </p>
+
+    <p>Загрузить файл (только txt, html, jpg):<br>
+      <input type="file" name="upload" size="40" accept="text/plain,text/html,image/jpeg">
+    </p>
+
+    <p>
+      <input type="submit" value="Отправить">
+      <input type="reset" value="Сброс">
+      <input type="button" value="Показать alert" onclick="alert('Пример кнопки')">
+    </p>
+  </form>
+
+  <p><a href="index.html">Вернуться</a></p>
+
+  <script>
+    document.getElementById('demoForm').addEventListener('submit', function(e){
+      // показать собранные данные (демо)
+      const form = e.target;
+      const data = new FormData(form);
+      let out = 'Данные формы:\n';
+      for (let pair of data.entries()) {
+        out += pair[0] + ': ' + pair[1] + '\n';
+      }
+      alert(out);
+    });
+  </script>
+</body>
+</html>
